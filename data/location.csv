@@ -169,7 +169,7 @@ id,code,name,has_hrp,in_gho,from_cods,reference_period_start,reference_period_en
 168,PLW,Palau,False,False,True,1986-01-01 00:00:00,
 169,PSE,State of Palestine,False,True,True,2013-02-06 00:00:00,
 170,PAN,Panama,False,True,True,1993-07-22 00:00:00,
-171,PNG,Papua New Guinea,False,False,True,1974-01-01 00:00:00,
+171,PNG,Papua New Guinea,False,True,True,1974-01-01 00:00:00,
 172,PRY,Paraguay,False,True,True,1974-01-01 00:00:00,
 173,PER,Peru,False,True,True,1974-01-01 00:00:00,
 174,PHL,Philippines,False,False,True,1976-01-01 00:00:00,
